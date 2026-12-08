@@ -3,6 +3,6 @@
 
 This is the working home of The Producer. 
 
-The project page can be found here: [https://github.com/users/williamwhorton/projects/2)](https://github.com/users/williamwhorton/projects/2)
+The project page can be found here: [https://github.com/users/williamwhorton/projects/2](https://github.com/users/williamwhorton/projects/2)
 
 

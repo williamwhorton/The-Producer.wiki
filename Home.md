@@ -1,5 +1,5 @@
 # The Producer (_working title_)
-## A Game about Making Haunted Houses
+## A Game about making Haunted Houses
 
 This is the working home of The Producer. 
 
